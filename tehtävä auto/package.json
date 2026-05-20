@@ -1,0 +1,10 @@
+{
+  "name": "banar-adrian-auto",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Web-komponentti autotietojen näyttämiseen + ostoskori (autovarasto).",
+  "scripts": {
+    "datapalvelin": "node datapalvelin.js"
+  }
+}
+

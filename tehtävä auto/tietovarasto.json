@@ -1,0 +1,44 @@
+[
+  {
+    "ID": 7,
+    "hinta": 15000,
+    "nimi": "Kilpuri",
+    "malli": "XL",
+    "lukumäärä": 1
+  },
+  {
+    "ID": 6,
+    "hinta": 4000,
+    "nimi": "Menopeli",
+    "malli": "VIP",
+    "lukumäärä": 1
+  },
+  {
+    "ID": 3,
+    "hinta": 4000,
+    "nimi": "Hoppa",
+    "malli": "GT",
+    "lukumäärä": 5
+  },
+  {
+    "ID": 1,
+    "hinta": 36000,
+    "nimi": "Ajokki",
+    "malli": "XXL",
+    "lukumäärä": 150
+  },
+  {
+    "ID": 2,
+    "hinta": 15000,
+    "nimi": "Biili",
+    "malli": "GT",
+    "lukumäärä": 100
+  },
+  {
+    "ID": 4,
+    "hinta": 25000,
+    "nimi": "Kottero",
+    "malli": "GT",
+    "lukumäärä": 5
+  }
+]
